@@ -40,7 +40,7 @@ document.addEventListener('DOMContentLoaded', () => {
             const body = encodeURIComponent(`Name: ${name}\nEmail: ${email}\n\nMessage:\n${message}`);
             
             // Redirect to mailto link
-            window.location.href = `mailto:alex@doorstepbarbers.com?subject=${subject}&body=${body}`;
+            window.location.href = `mailto:aolssonaslin@gmail.com?subject=${subject}&body=${body}`;
             
             alert('Opening your email client to send the request...');
         });
